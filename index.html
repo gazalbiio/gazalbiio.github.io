@@ -1,209 +1,281 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Gazali Bio SANNI | Architecte des Réponses Génétiques</title>
-    <meta name="description" content="Portfolio scientifique du Dr Gazali Bio SANNI, Généticien des Plantes expert en interactions Génotype × Environnement (GxE), stress climatique et modélisation agronomique.">
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- Playfair Display pour l'élégance académique des titres, Inter pour la clarté scientifique du texte -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-    
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gazali Bio Sanni, PhD | Généticien des plantes &amp; Biostatisticien</title>
+<meta name="description" content="Dr. Gazali Bio Sanni, plant breeder &amp; biostatistician. Génétique quantitative, G×E, cultures résilientes au climat. Conseil en biostatistique pour la recherche agronomique.">
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body>
-    
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#" class="brand-logo">Gazali Bio SANNI <span class="degree-badge">PhD</span></a>
-            <ul class="nav-links">
-                <li><a href="#about">Expertise</a></li>
-                <li><a href="#research">Recherche</a></li>
-                <li><a href="#publications">Publications</a></li>
-                <li><a href="#contact" class="btn-primary">Audit Stratégique</a></li>
-            </ul>
-        </div>
+<body class="lang-fr">
+<script>
+  (function () {
+    var l = localStorage.getItem("gs-lang");
+    if (l === "en") { document.body.classList.remove("lang-fr"); document.body.classList.add("lang-en"); }
+  })();
+</script>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/img/mark.svg" alt="" class="mark">
+      <span class="brand-text">
+        <strong>Gazali Bio Sanni, PhD</strong>
+        <span class="lang-fr">Généticien des plantes &amp; Biostatisticien</span>
+        <span class="lang-en">Plant Geneticist &amp; Biostatistician</span>
+      </span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html" class="active"><span class="lang-fr">Accueil</span><span class="lang-en">Home</span></a>
+      <a href="recherche.html"><span class="lang-fr">Recherche</span><span class="lang-en">Research</span></a>
+      <a href="publications.html">Publications</a>
+      <a href="code-outils.html"><span class="lang-fr">Code &amp; Outils</span><span class="lang-en">Code &amp; Tools</span></a>
+      <a href="services.html"><span class="lang-fr">Conseil</span><span class="lang-en">Consulting</span></a>
+      <a href="contact.html">Contact</a>
     </nav>
+    <div class="header-actions">
+      <div class="lang-switch">
+        <button data-lang="fr">FR</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <a href="contact.html" class="btn btn-primary btn-sm hide-mobile">
+        <span class="lang-fr">Me contacter</span><span class="lang-en">Get in touch</span>
+      </a>
+      <button class="nav-toggle" aria-label="Menu"><span></span></button>
+    </div>
+  </div>
+</header>
 
-    <!-- Hero Section -->
-    <header class="hero-section">
-        <div class="container hero-content">
-            <div class="hero-text">
-                <span class="subtitle">Agronome & Expert Biostatistique</span>
-                <h1>Décoder la complexité biologique par la <span class="highlight">Data Science.</span></h1>
-                <p>Spécialiste des interactions Génotype × Environnement et de la modélisation de la résilience climatique pour une agriculture de précision.</p>
-                <div class="hero-actions">
-                    <a href="#research" class="btn-primary">Découvrir mes travaux</a>
-                    <a href="#contact" class="btn-secondary">Me contacter</a>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <img src="profile.png" alt="Dr. Gazali Bio Sanni - Biostatisticien">
-                <div class="stats-badge badge-1">
-                    <span>8+</span>
-                    <span>Publications Q1</span>
-                </div>
-                <div class="stats-badge badge-2">
-                    <span>5+</span>
-                    <span>Ans d'expertise</span>
-                </div>
-            </div>
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-kicker">
+          <span class="lang-fr">Généticien des plantes · Biostatisticien</span>
+          <span class="lang-en">Plant Geneticist · Biostatistician</span>
         </div>
-    </header>
+        <h1>
+          <span class="lang-fr">Décoder la génétique pour des cultures résilientes au climat.</span>
+          <span class="lang-en">Decoding genetics for climate-resilient crops.</span>
+        </h1>
+        <p class="role">
+          <span class="lang-fr">Plant Breeder &amp; Agronomist · Génétique moléculaire &amp; quantitative · Interaction G×E · Cultures résilientes au climat</span>
+          <span class="lang-en">Plant Breeder &amp; Agronomist · Molecular &amp; Quantitative Genetics · G×E · Climate-Resilient Crops</span>
+        </p>
+        <p class="lede lang-fr">Docteur en génétique et amélioration des plantes, je combine essais multi-environnementaux, génétique quantitative et biologie moléculaire pour accélérer la sélection variétale. J'accompagne aussi chercheurs, doctorants et institutions dans l'analyse statistique de leurs données.</p>
+        <p class="lede lang-en">PhD in genetics and plant breeding, I combine multi-environment trials, quantitative genetics and molecular biology to accelerate variety selection. I also support researchers, PhD candidates and institutions with the statistical analysis of their data.</p>
 
-    <!-- Expertise / Tech Stack Section -->
-    <section id="about" class="section bg-soft">
-        <div class="container">
-            <div class="section-header">
-                <h2>Expertise Analytique</h2>
-                <p>Passer de la donnée brute à l'évidence scientifique de haut niveau.</p>
-            </div>
-            
-            <div class="tech-grid">
-                <!-- Data Strategy -->
-                <div class="tech-card">
-                    <div class="tech-icon">📊</div>
-                    <h3>Data Strategy</h3>
-                    <ul>
-                        <li>Audit de design expérimental</li>
-                        <li>Nettoyage & Imputation</li>
-                        <li>Protocoles de recherche Q1</li>
-                    </ul>
-                </div>
-                
-                <!-- Biostatistics -->
-                <div class="tech-card">
-                    <div class="tech-icon">🧬</div>
-                    <h3>Biostatistique</h3>
-                    <ul>
-                        <li>Modèles Mixtes (REML/BLUP)</li>
-                        <li>Analyse G×E Avancée</li>
-                        <li>Modélisation Stochastique</li>
-                    </ul>
-                </div>
-                
-                <!-- Tech Stack -->
-                <div class="tech-card">
-                    <div class="tech-icon">💻</div>
-                    <h3>Tech Stack</h3>
-                    <ul>
-                        <li>R (Lme4, Tidyverse)</li>
-                        <li>Python (Data Science)</li>
-                        <li>LaTeX / Markdown</li>
-                    </ul>
-                </div>
-            </div>
+        <div class="hero-meta">
+          <span>📍 Abomey-Calavi, Bénin</span>
+          <span class="lang-fr">🎓 PhD Génétique &amp; Amélioration des Plantes, 2025</span>
+          <span class="lang-en">🎓 PhD Genetics &amp; Plant Breeding, 2025</span>
+          <span>🔬 Bayer Foundation Fellow, Univ. of Cologne</span>
         </div>
-    </section>
 
-    <!-- Core Research Section -->
-    <section id="research" class="section">
-        <div class="container">
-            <div class="section-header">
-                <h2>Recherche & Impact</h2>
-                <p>Architecture génétique et environnementale des traits reproductifs.</p>
-            </div>
-            
-            <div class="study-grid">
-                <!-- Case Study 1 -->
-                <article class="study-card">
-                    <div class="study-image">🌡️</div>
-                    <div class="study-content">
-                        <span class="tag">Climate Resilience</span>
-                        <h3>Modélisation G×E</h3>
-                        <p>Décryptage de la stabilité variétale à travers des essais multi-locaux complexes.</p>
-                    </div>
-                </article>
-                
-                <!-- Case Study 2 -->
-                <article class="study-card">
-                    <div class="study-image">🌾</div>
-                    <div class="study-content">
-                        <span class="tag">Genotype Analysis</span>
-                        <h3>Le Modèle Sésame</h3>
-                        <p>Étude pionnière sur le contrôle génétique de la déhiscence des capsules.</p>
-                    </div>
-                </article>
-                
-                <!-- Case Study 3 -->
-                <article class="study-card">
-                    <div class="study-image">🧪</div>
-                    <div class="study-content">
-                        <span class="tag">Methodology</span>
-                        <h3>Audit de Données</h3>
-                        <p>Standardisation des flux d'analyse pour les laboratoires de génétique.</p>
-                    </div>
-                </article>
-            </div>
+        <div class="hero-cta">
+          <a href="contact.html" class="btn btn-primary">
+            <span class="lang-fr">Discuter de mon projet</span><span class="lang-en">Discuss your project</span>
+          </a>
+          <a href="publications.html" class="btn btn-ghost">
+            <span class="lang-fr">Voir mes publications</span><span class="lang-en">View publications</span>
+          </a>
         </div>
-    </section>
+      </div>
 
-    <!-- Publications Section -->
-    <section id="publications" class="section bg-soft">
-        <div class="container">
-            <div class="section-header">
-                <h2>Publications Récentes</h2>
-                <p>Découvrez mes dernières contributions dans les journaux internationaux (CABI, Heliyon, MDPI).</p>
-            </div>
-            
-            <div class="publications-list">
-                <!-- CABI 2026 -->
-                <article class="pub-card">
-                    <div class="pub-year">2026</div>
-                    <div class="pub-details">
-                        <h3>Unlocking the promise of sesame industry in Africa</h3>
-                        <p class="authors">Sanni, G.B.T.A., Ezin, V., Odjo, T., Ahanchede, A.</p>
-                        <p class="journal">CABI Agriculture and Bioscience</p>
-                        <a href="https://doi.org/10.1079/ab.2026.0022" target="_blank" class="pub-link">Voir la Publication ↗</a>
-                    </div>
-                </article>
-
-                <!-- IJ Agronomy 2025 -->
-                <article class="pub-card">
-                    <div class="pub-year">2025</div>
-                    <div class="pub-details">
-                        <h3>Genetic Characterization for Dehiscence‐Related Traits</h3>
-                        <p class="authors">Sanni, G.B.T.A., Ezin, V., et al.</p>
-                        <p class="journal">International Journal of Agronomy</p>
-                        <a href="https://doi.org/10.1155/ioa/6686112" target="_blank" class="pub-link">Voir la Publication ↗</a>
-                    </div>
-                </article>
-                
-                <!-- More publications... (Truncated for readability, keeping the structure) -->
-                <article class="pub-card">
-                    <div class="pub-year">2024</div>
-                    <div class="pub-details">
-                        <h3>Production and Achievements in Sesamum indicum Industry</h3>
-                        <p class="authors">Sanni, G.B.T.A., et al.</p>
-                        <p class="journal">Oil Crop Science</p>
-                        <a href="https://doi.org/10.1016/j.ocsci.2024.06.006" target="_blank" class="pub-link">Voir la Publication ↗</a>
-                    </div>
-                </article>
-            </div>
+      <div class="hero-portrait">
+        <img src="assets/img/deco-leaf.svg" alt="" class="portrait-deco">
+        <div class="portrait-frame">
+          <img src="assets/img/profile.png" alt="Dr. Gazali Bio Sanni">
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- Footer -->
-    <footer id="contact">
-        <div class="container footer-content">
-            <div class="footer-text">
-                <h2>Collaborons.</h2>
-                <p>Que ce soit pour un audit statistique, une collaboration de recherche ou un projet data, parlons-en.</p>
-                <a href="mailto:gazalbiio@gmail.com" class="btn-primary">gazalbiio@gmail.com</a>
-            </div>
-            <div class="social-links">
-                <a href="#">LinkedIn</a>
-                <a href="#">ResearchGate</a>
-                <a href="#">ORCID</a>
-                <a href="#">GitHub</a>
-            </div>
+  <section>
+    <div class="container">
+      <div class="grid" style="grid-template-columns: 1fr 1fr; gap:56px; align-items:start;">
+        <div>
+          <div class="eyebrow"><span class="lang-fr">Profil</span><span class="lang-en">Profile</span></div>
+          <h2 class="lang-fr">Entre le champ, le laboratoire et les données</h2>
+          <h2 class="lang-en">Between the field, the lab and the data</h2>
+          <p class="lang-fr">Sélectionneur et agronome spécialisé en génétique quantitative et en interaction génotype × environnement (G×E), je m'intéresse particulièrement aux traits reproductifs, à la stabilité du rendement et à la résistance à la déhiscence des capsules sous stress thermique. Mon expérience couvre les essais multi-environnementaux, la génétique statistique et la modélisation prédictive, complétée par une formation en biologie moléculaire.</p>
+          <p class="lang-en">Plant breeder and agronomist specializing in quantitative genetics and genotype × environment interaction (G×E), with a focus on reproductive traits, yield stability, and capsule dehiscence under heat stress. My experience spans multi-environment field trials, statistical genetics, and predictive modeling, complemented by molecular biology training.</p>
+          <p class="lang-fr">J'élargis aujourd'hui mon expertise vers la génétique moléculaire, la génomique et la transcriptomique, pour relier mécanismes génétiques et performance au champ, via des collaborations internationales au service de cultures résilientes au climat.</p>
+          <p class="lang-en">I am currently expanding toward molecular genetics, genomics and transcriptomics, aiming to bridge genetic mechanisms and field performance for climate-resilient crop improvement through international collaborations.</p>
         </div>
-    </footer>
+        <div>
+          <div class="eyebrow"><span class="lang-fr">Axes de recherche</span><span class="lang-en">Research interests</span></div>
+          <div class="tag-cloud lang-fr">
+            <span class="tag">Génétique moléculaire</span>
+            <span class="tag">Génomique &amp; transcriptomique</span>
+            <span class="tag">Génétique quantitative</span>
+            <span class="tag">Interaction G×E</span>
+            <span class="tag">Stabilité du rendement</span>
+            <span class="tag">Déhiscence des capsules</span>
+            <span class="tag">Stress thermique &amp; hydrique</span>
+            <span class="tag">Sélection climato-intelligente</span>
+          </div>
+          <div class="tag-cloud lang-en">
+            <span class="tag">Molecular genetics</span>
+            <span class="tag">Genomics &amp; transcriptomics</span>
+            <span class="tag">Quantitative genetics</span>
+            <span class="tag">G×E interaction</span>
+            <span class="tag">Yield stability</span>
+            <span class="tag">Capsule dehiscence</span>
+            <span class="tag">Heat &amp; drought stress</span>
+            <span class="tag">Climate-smart breeding</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <section class="bg-tint">
+    <div class="container">
+      <div class="section-head center">
+        <div class="eyebrow"><span class="lang-fr">Expertise</span><span class="lang-en">Expertise</span></div>
+        <h2 class="lang-fr">Une expertise à trois dimensions</h2>
+        <h2 class="lang-en">One expertise, three dimensions</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3 class="lang-fr">Génétique quantitative &amp; G×E</h3>
+          <h3 class="lang-en">Quantitative Genetics &amp; G×E</h3>
+          <p class="lang-fr">Modèles mixtes (REML/BLUP), AMMI &amp; GGE biplot, dispositifs half-diallel, héritabilité, hétérosis et aptitude à la combinaison.</p>
+          <p class="lang-en">Mixed models (REML/BLUP), AMMI &amp; GGE biplot, half-diallel designs, heritability, heterosis and combining ability.</p>
+          <a href="recherche.html" class="btn btn-ghost btn-sm" style="margin-top:14px;"><span class="lang-fr">Voir la recherche</span><span class="lang-en">See research</span></a>
+        </div>
+        <div class="card">
+          <h3 class="lang-fr">Biologie moléculaire &amp; génomique</h3>
+          <h3 class="lang-en">Molecular Biology &amp; Genomics</h3>
+          <p class="lang-fr">Extraction ADN/ARN, PCR/qPCR, séquençage, contrôle qualité RNA-seq, chromatographie ionique. Formation à l'Université de Cologne.</p>
+          <p class="lang-en">DNA/RNA extraction, PCR/qPCR, sequencing, RNA-seq quality control, ion chromatography. Trained at the University of Cologne.</p>
+          <a href="recherche.html" class="btn btn-ghost btn-sm" style="margin-top:14px;"><span class="lang-fr">Voir la recherche</span><span class="lang-en">See research</span></a>
+        </div>
+        <div class="card">
+          <h3 class="lang-fr">Conseil &amp; formation en biostatistique</h3>
+          <h3 class="lang-en">Biostatistics Consulting &amp; Training</h3>
+          <p class="lang-fr">Audit de dispositif expérimental, nettoyage de données, analyses R, accompagnement à la rédaction scientifique pour chercheurs et doctorants.</p>
+          <p class="lang-en">Experimental design audits, data cleaning, R-based analysis, and scientific writing support for researchers and PhD candidates.</p>
+          <a href="services.html" class="btn btn-ghost btn-sm" style="margin-top:14px;"><span class="lang-fr">Voir les services</span><span class="lang-en">See services</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="grid" style="grid-template-columns: 1fr auto; align-items:center; gap:24px;">
+        <div>
+          <div class="eyebrow">Publications</div>
+          <h2 class="lang-fr">Recherche publiée dans des revues internationales</h2>
+          <h2 class="lang-en">Research published in international journals</h2>
+        </div>
+        <a href="publications.html" class="btn btn-ghost"><span class="lang-fr">Toutes les publications →</span><span class="lang-en">All publications →</span></a>
+      </div>
+      <div class="pub-list" style="margin-top:20px;">
+        <div class="pub-item">
+          <div class="year">2026</div>
+          <div>
+            <h3>Unlocking the promise of sesame (<em>Sesamum indicum</em> L.) industry in Africa</h3>
+            <div class="journal">CABI Agriculture and Bioscience</div>
+          </div>
+        </div>
+        <div class="pub-item">
+          <div class="year">2025</div>
+          <div>
+            <h3>Genetic and Agro-Morphological Characterization of Sesame Genotypes for Dehiscence-Related Traits and Grain Yield Performances</h3>
+            <div class="journal">International Journal of Agronomy</div>
+          </div>
+        </div>
+        <div class="pub-item">
+          <div class="year">2024</div>
+          <div>
+            <h3>Production and Achievements in <em>Sesamum indicum</em> Industry in the World: Past and Current State</h3>
+            <div class="journal">Oil Crop Science</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-sage">
+    <div class="container" style="text-align:center; max-width:720px;">
+      <div class="eyebrow" style="justify-content:center;"><span class="lang-fr">Conseil en biostatistique</span><span class="lang-en">Biostatistics consulting</span></div>
+      <h2 class="lang-fr">Un appui statistique fiable pour votre thèse, votre essai ou votre publication</h2>
+      <h2 class="lang-en">Reliable statistical support for your thesis, trial or publication</h2>
+      <p class="lang-fr">Conception expérimentale, analyse de données agronomiques et biologiques, modèles mixtes, analyses multivariées. Je vous aide à produire des résultats robustes et publiables.</p>
+      <p class="lang-en">Experimental design, agronomic and biological data analysis, mixed models, multivariate analysis. I help you produce robust, publication-ready results.</p>
+      <div class="hero-cta" style="justify-content:center;">
+        <a href="services.html" class="btn" style="background:#fff; color:var(--sage-dark);"><span class="lang-fr">Découvrir les services</span><span class="lang-en">Discover services</span></a>
+        <a href="contact.html" class="btn btn-ghost-invert"><span class="lang-fr">Me contacter</span><span class="lang-en">Get in touch</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="container">
+      <div class="callout">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3v4M16 3v4M4 9h16M5 6h14a1 1 0 011 1v12a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1z"/><path d="M9 13l2 2 4-4"/></svg>
+        <div style="flex:1;">
+          <h3 class="lang-fr">Scripts R gratuits pour la recherche agronomique</h3>
+          <h3 class="lang-en">Free R scripts for agronomic research</h3>
+          <p class="lang-fr">Biplots AMMI/GGE, modèles mixtes, forest plots, courbes de croissance… une bibliothèque de scripts R reproductibles, en accès libre sur GitHub.</p>
+          <p class="lang-en">AMMI/GGE biplots, mixed models, forest plots, growth curves… a library of reproducible R scripts, freely available on GitHub.</p>
+        </div>
+        <a href="code-outils.html" class="btn btn-primary btn-sm" style="align-self:center;"><span class="lang-fr">Explorer →</span><span class="lang-en">Explore →</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/img/mark.svg" class="mark" alt="">
+          <strong>Gazali Bio Sanni</strong>
+        </div>
+        <p class="lang-fr">Généticien des plantes et biostatisticien basé à Abomey-Calavi, Bénin. Analyse G×E, modèles mixtes et conseil en biostatistique pour la recherche agronomique.</p>
+        <p class="lang-en">Plant geneticist and biostatistician based in Abomey-Calavi, Benin. G×E analysis, mixed models, and biostatistics consulting for agronomic research.</p>
+      </div>
+      <div>
+        <h4><span class="lang-fr">Navigation</span><span class="lang-en">Navigation</span></h4>
+        <ul>
+          <li><a href="recherche.html"><span class="lang-fr">Recherche</span><span class="lang-en">Research</span></a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="code-outils.html"><span class="lang-fr">Code &amp; Outils</span><span class="lang-en">Code &amp; Tools</span></a></li>
+          <li><a href="services.html"><span class="lang-fr">Conseil</span><span class="lang-en">Consulting</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:gazalbiio@gmail.com">gazalbiio@gmail.com</a></li>
+          <li><a href="tel:+22997211948">+229 97 21 19 48</a></li>
+          <li><span class="lang-fr">Abomey-Calavi, Bénin</span><span class="lang-en">Abomey-Calavi, Benin</span></li>
+        </ul>
+        <div class="social-row">
+          <a href="http://www.linkedin.com/in/gazali-sanni" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 8.5H4V20h2.94V8.5zM5.47 4a1.7 1.7 0 100 3.4 1.7 1.7 0 000-3.4zM20 13.28c0-3.14-1.68-4.6-3.92-4.6-1.8 0-2.6 1-3.05 1.7V8.5H10v11.5h2.94v-6.42c0-.34.02-.68.12-.92.27-.68.88-1.38 1.9-1.38 1.34 0 1.88 1.02 1.88 2.52v6.2H20v-6.7z"/></svg></a>
+          <a href="https://www.researchgate.net/profile/Gazali-Sanni-2" target="_blank" rel="noopener" aria-label="ResearchGate"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.5 5.5c-2 0-3.4 1.1-4.2 2.5-.8-1.6-2.4-2.5-4.3-2.5C8 5.5 6 7.6 6 10.4c0 3.5 3.2 6.3 8 10.7 4.8-4.4 8-7.2 8-10.7 0-2.8-1.9-4.9-2.5-4.9zM9 9.2h1.8c1.2 0 1.9.6 1.9 1.6 0 .8-.5 1.3-1.1 1.5l1.3 2.4h-1.2l-1.1-2.2h-.7v2.2H9V9.2zm.9.9v1.6h.8c.6 0 .9-.3.9-.8s-.3-.8-.9-.8h-.8z"/></svg></a>
+          <a href="https://orcid.org/0009-0001-4920-0578" target="_blank" rel="noopener" aria-label="ORCID"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM8.8 7.3a1.1 1.1 0 110 2.2 1.1 1.1 0 010-2.2zM8 10.3h1.6V17H8v-6.7zm3.2 0h2.6c2.4 0 3.5 1.7 3.5 3.4 0 1.9-1.5 3.3-3.5 3.3h-2.6v-6.7zm1.6 1.3v4h.9c1.5 0 2.2-1.1 2.2-2s-.6-2-2.2-2h-.9z"/></svg></a>
+          <a href="https://github.com/gazalbiio" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.6.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.7 1a9.3 9.3 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 3.9-1.3 6.8-5.1 6.8-9.6C22 6.6 17.5 2 12 2z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span class="current-year"></span> Gazali Bio Sanni. <span class="lang-fr">Tous droits réservés.</span><span class="lang-en">All rights reserved.</span></span>
+      <span class="lang-fr">Conçu avec R, Python &amp; beaucoup de café.</span>
+      <span class="lang-en">Built with R, Python &amp; a lot of coffee.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
 </body>
 </html>

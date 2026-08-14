@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Code &amp; Outils | Gazali Bio Sanni, PhD</title>
+<meta name="description" content="Bibliothèque de scripts R gratuits et reproductibles pour la recherche agronomique : AMMI/GGE, modèles mixtes, forest plots, courbes de croissance et plus.">
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="lang-fr">
+<script>
+  (function () {
+    var l = localStorage.getItem("gs-lang");
+    if (l === "en") { document.body.classList.remove("lang-fr"); document.body.classList.add("lang-en"); }
+  })();
+</script>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/img/mark.svg" alt="" class="mark">
+      <span class="brand-text">
+        <strong>Gazali Bio Sanni, PhD</strong>
+        <span class="lang-fr">Généticien des plantes &amp; Biostatisticien</span>
+        <span class="lang-en">Plant Geneticist &amp; Biostatistician</span>
+      </span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html"><span class="lang-fr">Accueil</span><span class="lang-en">Home</span></a>
+      <a href="recherche.html"><span class="lang-fr">Recherche</span><span class="lang-en">Research</span></a>
+      <a href="publications.html">Publications</a>
+      <a href="code-outils.html" class="active"><span class="lang-fr">Code &amp; Outils</span><span class="lang-en">Code &amp; Tools</span></a>
+      <a href="services.html"><span class="lang-fr">Conseil</span><span class="lang-en">Consulting</span></a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch">
+        <button data-lang="fr">FR</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <a href="contact.html" class="btn btn-primary btn-sm hide-mobile">
+        <span class="lang-fr">Me contacter</span><span class="lang-en">Get in touch</span>
+      </a>
+      <button class="nav-toggle" aria-label="Menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="eyebrow"><span class="lang-fr">Code &amp; Outils</span><span class="lang-en">Code &amp; Tools</span></div>
+      <h1 class="lang-fr">Des scripts R reproductibles, en accès libre</h1>
+      <h1 class="lang-en">Reproducible R scripts, freely available</h1>
+      <p class="lede lang-fr">Une bibliothèque de graphiques et analyses courants en recherche agronomique et biostatistique. Chaque script est documenté et hébergé sur GitHub, prêt à être adapté à vos propres données.</p>
+      <p class="lede lang-en">A library of visualizations and analyses common in agronomic and biostatistics research. Each script is documented and hosted on GitHub, ready to adapt to your own data.</p>
+      <div class="hero-cta" style="margin-top:20px;">
+        <a href="https://github.com/gazalbiio/r-biostat-scripts" target="_blank" rel="noopener" class="btn btn-primary">
+          <span class="lang-fr">Voir le dépôt GitHub</span><span class="lang-en">View GitHub repo</span> ↗
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="container">
+      <div class="callout">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-4M17 3h4v4M21 3l-9 9"/></svg>
+        <div>
+          <h3 class="lang-fr">Pipelines bioinformatiques (bientôt disponibles)</h3>
+          <h3 class="lang-en">Bioinformatics pipelines (coming soon)</h3>
+          <p class="lang-fr">Des pipelines pour l'analyse RNA-seq, le contrôle qualité et l'expression différentielle viendront prochainement enrichir cette bibliothèque.</p>
+          <p class="lang-en">Pipelines for RNA-seq analysis, quality control and differential expression will be added to this library soon.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tight bg-tint">
+    <div class="container">
+      <div class="grid grid-3">
+
+        <div class="card script-card">
+          <div class="script-thumb"><img src="assets/img/scripts/Post_11_AMMI_Biplot_GxE.png" alt="AMMI Biplot G×E" loading="lazy"></div>
+          <div class="script-body">
+            <h3 class="lang-fr">Biplot AMMI : Interaction G×E</h3>
+            <h3 class="lang-en">AMMI Biplot: G×E Interaction</h3>
+            <p class="lang-fr">Comment choisir une variété stable quand vos essais sont répartis sur plusieurs sites ?</p>
+            <p class="lang-en">How to pick a stable variety when your trials span multiple sites.</p>
+            <div class="script-links"><a class="btn btn-ghost btn-sm" href="https://github.com/gazalbiio/r-biostat-scripts/tree/main/Post_11_AMMI_Biplot_GxE" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </div>
+
+        <div class="card script-card">
+          <div class="script-thumb"><img src="assets/img/scripts/Post_08_PCA_Biplot.png" alt="PCA Biplot" loading="lazy"></div>
+          <div class="script-body">
+            <h3 class="lang-fr">Biplot ACP : Positionnement variétal</h3>
+            <h3 class="lang-en">PCA Biplot: Variety Positioning</h3>
+            <p class="lang-fr">Comment positionner vos variétés sur un plan factoriel lisible et élégant pour vos publications ?</p>
+            <p class="lang-en">How to position your varieties on a clean, publication-ready factorial plane.</p>
+            <div class="script-links"><a class="btn btn-ghost btn-sm" href="https://github.com/gazalbiio/r-biostat-scripts/tree/main/Post_08_PCA_Biplot" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </div>
+
+        <div class="card script-card">
+          <div class="script-thumb"><img src="assets/img/scripts/Post_10_Forest_Plot_Meta_Analyse.png" alt="Forest Plot" loading="lazy"></div>
+          <div class="script-body">
+            <h3 class="lang-fr">Forest plot : Méta-analyse</h3>
+            <h3 class="lang-en">Forest Plot: Meta-Analysis</h3>
+            <p class="lang-fr">Comment résumer 8 études différentes en un seul graphique lisible pour votre revue de littérature ?</p>
+            <p class="lang-en">How to summarize 8 studies in one readable plot for your literature review.</p>
+            <div class="script-links"><a class="btn btn-ghost btn-sm" href="https://github.com/gazalbiio/r-biostat-scripts/tree/main/Post_10_Forest_Plot_Meta_Analyse" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </div>
+
+        <div class="card script-card">
+          <div class="script-thumb"><img src="assets/img/scripts/Post_07_Heatmap_Correlation.png" alt="Correlation Heatmap" loading="lazy"></div>
+          <div class="script-body">
+            <h3 class="lang-fr">Heatmap de corrélation : Données de sol</h3>
+            <h3 class="lang-en">Correlation Heatmap: Soil Variables</h3>
+            <p class="lang-fr">Comment identifier instantanément les blocs de variables corrélées dans vos données de sol ?</p>
+            <p class="lang-en">How to instantly spot blocks of correlated variables in your soil data.</p>
+            <div class="script-links"><a class="btn btn-ghost btn-sm" href="https://github.com/gazalbiio/r-biostat-scripts/tree/main/Post_07_Heatmap_Correlation" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </div>
+
+        <div class="card script-card">
+          <div class="script-thumb"><img src="assets/img/scripts/Post_12_Kaplan_Meier_Survie.png" alt="Kaplan-Meier Curve" loading="lazy"></div>
+          <div class="script-body">
+            <h3 class="lang-fr">Courbe de Kaplan-Meier : Analyse de survie</h3>
+            <h3 class="lang-en">Kaplan-Meier Curve: Survival Analysis</h3>
+            <p class="lang-fr">Comment analyser un temps avant événement quand toutes vos observations ne vont pas jusqu'au bout de l'essai ?</p>
+            <p class="lang-en">How to analyze time-to-event data when not all observations reach the end of the trial.</p>
+            <div class="script-links"><a class="btn btn-ghost btn-sm" href="https://github.com/gazalbiio/r-biostat-scripts/tree/main/Post_12_Kaplan_Meier_Survie" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </div>
+
+        <div class="card script-card">
+          <div class="script-thumb"><img src="assets/img/scripts/Post_13_Bland_Altman.png" alt="Bland-Altman Plot" loading="lazy"></div>
+          <div class="script-body">
+            <h3 class="lang-fr">Bland-Altman : Concordance de méthodes</h3>
+            <h3 class="lang-en">Bland-Altman: Method Agreement</h3>
+            <p class="lang-fr">Un coefficient de corrélation de 0.95 suffit-il pour dire que deux méthodes sont interchangeables ? Non.</p>
+            <p class="lang-en">Is a 0.95 correlation enough to call two measurement methods interchangeable? No.</p>
+            <div class="script-links"><a class="btn btn-ghost btn-sm" href="https://github.com/gazalbiio/r-biostat-scripts/tree/main/Post_13_Bland_Altman" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </div>
+
+        <div class="card script-card">
+          <div class="script-thumb"><img src="assets/img/scripts/Post_15_Volcano_Plot.png" alt="Volcano Plot" loading="lazy"></div>
+          <div class="script-body">
+            <h3 class="lang-fr">Volcano plot : Tests multiples</h3>
+            <h3 class="lang-en">Volcano Plot: Multiple Testing</h3>
+            <p class="lang-fr">Comment comparer 200 variables entre deux groupes sans perdre le contrôle du risque d'erreur ?</p>
+            <p class="lang-en">How to compare 200 variables between two groups without losing control of the error rate.</p>
+            <div class="script-links"><a class="btn btn-ghost btn-sm" href="https://github.com/gazalbiio/r-biostat-scripts/tree/main/Post_15_Volcano_Plot" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </div>
+
+        <div class="card script-card">
+          <div class="script-thumb"><img src="assets/img/scripts/Post_14_Caterpillar_Plot_Effets_Aleatoires.png" alt="Caterpillar Plot" loading="lazy"></div>
+          <div class="script-body">
+            <h3 class="lang-fr">Caterpillar plot : Effets aléatoires</h3>
+            <h3 class="lang-en">Caterpillar Plot: Random Effects</h3>
+            <p class="lang-fr">Vos fermes, blocs ou sites ne sont pas tous identiques. Comment visualiser cette variabilité ?</p>
+            <p class="lang-en">Your farms, blocks or sites aren't all alike. How to visualize that variability.</p>
+            <div class="script-links"><a class="btn btn-ghost btn-sm" href="https://github.com/gazalbiio/r-biostat-scripts/tree/main/Post_14_Caterpillar_Plot_Effets_Aleatoires" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </div>
+
+        <div class="card script-card">
+          <div class="script-thumb"><img src="assets/img/scripts/Post_19_Courbe_Croissance_Gompertz.png" alt="Gompertz Growth Curve" loading="lazy"></div>
+          <div class="script-body">
+            <h3 class="lang-fr">Courbe de croissance de Gompertz</h3>
+            <h3 class="lang-en">Gompertz Growth Curve</h3>
+            <p class="lang-fr">Une croissance animale n'est jamais linéaire. Pourquoi ajuster une droite quand un modèle biologique existe déjà ?</p>
+            <p class="lang-en">Animal growth is never linear. Why fit a straight line when a biological model already exists?</p>
+            <div class="script-links"><a class="btn btn-ghost btn-sm" href="https://github.com/gazalbiio/r-biostat-scripts/tree/main/Post_19_Courbe_Croissance_Gompertz" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </div>
+
+        <div class="card script-card">
+          <div class="script-thumb"><img src="assets/img/scripts/Post_09_Violin_Boxplot.png" alt="Violin Boxplot" loading="lazy"></div>
+          <div class="script-body">
+            <h3 class="lang-fr">Violin + Boxplot : Distribution des traitements</h3>
+            <h3 class="lang-en">Violin + Boxplot: Treatment Distribution</h3>
+            <p class="lang-fr">Comment afficher la distribution, le résumé statistique et chaque observation sur un seul graphique ?</p>
+            <p class="lang-en">How to show distribution, summary statistics and every observation in one plot.</p>
+            <div class="script-links"><a class="btn btn-ghost btn-sm" href="https://github.com/gazalbiio/r-biostat-scripts/tree/main/Post_09_Violin_Boxplot" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </div>
+
+        <div class="card script-card">
+          <div class="script-thumb"><img src="assets/img/scripts/Post_16_Sankey_Flux_Biomasse_Carbone.png" alt="Sankey Diagram" loading="lazy"></div>
+          <div class="script-body">
+            <h3 class="lang-fr">Sankey : Flux de biomasse &amp; carbone</h3>
+            <h3 class="lang-en">Sankey Diagram: Biomass &amp; Carbon Flow</h3>
+            <p class="lang-fr">Comment montrer en un coup d'œil où va la biomasse d'un écosystème, du tronc jusqu'au stock de carbone ?</p>
+            <p class="lang-en">How to show at a glance where an ecosystem's biomass goes, from trunk to carbon stock.</p>
+            <div class="script-links"><a class="btn btn-ghost btn-sm" href="https://github.com/gazalbiio/r-biostat-scripts/tree/main/Post_16_Sankey_Flux_Biomasse_Carbone" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </div>
+
+        <div class="card script-card">
+          <div class="script-thumb"><img src="assets/img/scripts/Post_17_Radar_Profil_Nutritionnel.png" alt="Radar Chart" loading="lazy"></div>
+          <div class="script-body">
+            <h3 class="lang-fr">Radar chart : Profil nutritionnel</h3>
+            <h3 class="lang-en">Radar Chart: Nutritional Profile</h3>
+            <p class="lang-fr">Comment comparer 5 aliments sur 5 critères nutritionnels à la fois, sans faire 5 graphiques séparés ?</p>
+            <p class="lang-en">How to compare 5 foods across 5 nutritional criteria at once, in a single chart.</p>
+            <div class="script-links"><a class="btn btn-ghost btn-sm" href="https://github.com/gazalbiio/r-biostat-scripts/tree/main/Post_17_Radar_Profil_Nutritionnel" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </div>
+
+        <div class="card script-card">
+          <div class="script-thumb"><img src="assets/img/scripts/Post_18_Scatter_Regression_Profitabilite.png" alt="Scatter Regression" loading="lazy"></div>
+          <div class="script-body">
+            <h3 class="lang-fr">Nuage de points &amp; régression : Profitabilité</h3>
+            <h3 class="lang-en">Scatter &amp; Regression: Profitability</h3>
+            <p class="lang-fr">La surface d'une exploitation garantit-elle vraiment une meilleure marge nette ?</p>
+            <p class="lang-en">Does farm size really guarantee a better net margin?</p>
+            <div class="script-links"><a class="btn btn-ghost btn-sm" href="https://github.com/gazalbiio/r-biostat-scripts/tree/main/Post_18_Scatter_Regression_Profitabilite" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </div>
+
+        <div class="card script-card">
+          <div class="script-thumb"><img src="assets/img/scripts/Post_04_Circular_Barplot.png" alt="Circular Barplot" loading="lazy"></div>
+          <div class="script-body">
+            <h3 class="lang-fr">Barplot circulaire : Profil fermentaire</h3>
+            <h3 class="lang-en">Circular Barplot: Fermentation Profile</h3>
+            <p class="lang-fr">Comment visualiser le profil fermentaire de 60 animaux sur un seul graphique spectaculaire ?</p>
+            <p class="lang-en">How to visualize the fermentation profile of 60 animals in one striking chart.</p>
+            <div class="script-links"><a class="btn btn-ghost btn-sm" href="https://github.com/gazalbiio/r-biostat-scripts/tree/main/Post_04_Circular_Barplot" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </div>
+
+        <div class="card script-card">
+          <div class="script-thumb"><img src="assets/img/scripts/Post_02_Germination.png" alt="Germination Plot" loading="lazy"></div>
+          <div class="script-body">
+            <h3 class="lang-fr">Graphique de germination à 4 dimensions</h3>
+            <h3 class="lang-en">4D Germination Plot</h3>
+            <p class="lang-fr">Comment visualiser 4 dimensions expérimentales sur un seul graphique simple et utile ?</p>
+            <p class="lang-en">How to visualize 4 experimental dimensions in a single, useful plot.</p>
+            <div class="script-links"><a class="btn btn-ghost btn-sm" href="https://github.com/gazalbiio/r-biostat-scripts/tree/main/Post_02_Germination" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </div>
+
+        <div class="card script-card">
+          <div class="script-thumb"><img src="assets/img/scripts/Post_01_Tornade_Vulnerabilite.png" alt="Tornado Plot" loading="lazy"></div>
+          <div class="script-body">
+            <h3 class="lang-fr">Tornado plot : Régression &amp; vulnérabilité</h3>
+            <h3 class="lang-en">Tornado Plot: Regression &amp; Vulnerability</h3>
+            <p class="lang-fr">Comment valoriser vos résultats de régression dans vos articles et thèses ?</p>
+            <p class="lang-en">How to present regression results clearly in your papers and thesis.</p>
+            <div class="script-links"><a class="btn btn-ghost btn-sm" href="https://github.com/gazalbiio/r-biostat-scripts/tree/main/Post_01_Tornade_Vulnerabilite" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-sage tight">
+    <div class="container" style="text-align:center;">
+      <h2 class="lang-fr">Envie d'un script adapté à vos propres données ?</h2>
+      <h2 class="lang-en">Want a script adapted to your own data?</h2>
+      <a href="services.html" class="btn" style="background:#fff; color:var(--sage-dark); margin-top:10px;">
+        <span class="lang-fr">Voir les services de conseil</span><span class="lang-en">See consulting services</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/img/mark.svg" class="mark" alt="">
+          <strong>Gazali Bio Sanni</strong>
+        </div>
+        <p class="lang-fr">Généticien des plantes et biostatisticien basé à Abomey-Calavi, Bénin. Analyse G×E, modèles mixtes et conseil en biostatistique pour la recherche agronomique.</p>
+        <p class="lang-en">Plant geneticist and biostatistician based in Abomey-Calavi, Benin. G×E analysis, mixed models, and biostatistics consulting for agronomic research.</p>
+      </div>
+      <div>
+        <h4><span class="lang-fr">Navigation</span><span class="lang-en">Navigation</span></h4>
+        <ul>
+          <li><a href="recherche.html"><span class="lang-fr">Recherche</span><span class="lang-en">Research</span></a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="code-outils.html"><span class="lang-fr">Code &amp; Outils</span><span class="lang-en">Code &amp; Tools</span></a></li>
+          <li><a href="services.html"><span class="lang-fr">Conseil</span><span class="lang-en">Consulting</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:gazalbiio@gmail.com">gazalbiio@gmail.com</a></li>
+          <li><a href="tel:+22997211948">+229 97 21 19 48</a></li>
+          <li><span class="lang-fr">Abomey-Calavi, Bénin</span><span class="lang-en">Abomey-Calavi, Benin</span></li>
+        </ul>
+        <div class="social-row">
+          <a href="http://www.linkedin.com/in/gazali-sanni" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 8.5H4V20h2.94V8.5zM5.47 4a1.7 1.7 0 100 3.4 1.7 1.7 0 000-3.4zM20 13.28c0-3.14-1.68-4.6-3.92-4.6-1.8 0-2.6 1-3.05 1.7V8.5H10v11.5h2.94v-6.42c0-.34.02-.68.12-.92.27-.68.88-1.38 1.9-1.38 1.34 0 1.88 1.02 1.88 2.52v6.2H20v-6.7z"/></svg></a>
+          <a href="https://www.researchgate.net/profile/Gazali-Sanni-2" target="_blank" rel="noopener" aria-label="ResearchGate"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.5 5.5c-2 0-3.4 1.1-4.2 2.5-.8-1.6-2.4-2.5-4.3-2.5C8 5.5 6 7.6 6 10.4c0 3.5 3.2 6.3 8 10.7 4.8-4.4 8-7.2 8-10.7 0-2.8-1.9-4.9-2.5-4.9zM9 9.2h1.8c1.2 0 1.9.6 1.9 1.6 0 .8-.5 1.3-1.1 1.5l1.3 2.4h-1.2l-1.1-2.2h-.7v2.2H9V9.2zm.9.9v1.6h.8c.6 0 .9-.3.9-.8s-.3-.8-.9-.8h-.8z"/></svg></a>
+          <a href="https://orcid.org/0009-0001-4920-0578" target="_blank" rel="noopener" aria-label="ORCID"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM8.8 7.3a1.1 1.1 0 110 2.2 1.1 1.1 0 010-2.2zM8 10.3h1.6V17H8v-6.7zm3.2 0h2.6c2.4 0 3.5 1.7 3.5 3.4 0 1.9-1.5 3.3-3.5 3.3h-2.6v-6.7zm1.6 1.3v4h.9c1.5 0 2.2-1.1 2.2-2s-.6-2-2.2-2h-.9z"/></svg></a>
+          <a href="https://github.com/gazalbiio" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.6.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.7 1a9.3 9.3 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 3.9-1.3 6.8-5.1 6.8-9.6C22 6.6 17.5 2 12 2z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span class="current-year"></span> Gazali Bio Sanni. <span class="lang-fr">Tous droits réservés.</span><span class="lang-en">All rights reserved.</span></span>
+      <span class="lang-fr">Conçu avec R, Python &amp; beaucoup de café.</span>
+      <span class="lang-en">Built with R, Python &amp; a lot of coffee.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
