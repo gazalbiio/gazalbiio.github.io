@@ -225,11 +225,7 @@ nav.main-nav a:hover, nav.main-nav a.active {
   padding: 64px 0 96px;
   overflow: hidden;
 }
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  max-width: 760px;
-}
+.hero-text { max-width: 760px; }
 .hero-kicker {
   font-size: 0.95rem;
   color: var(--sage-dark);
@@ -242,7 +238,7 @@ nav.main-nav a:hover, nav.main-nav a.active {
   color: var(--ink-soft);
   margin-bottom: 1.3em;
 }
-.hero .lede { font-size: 1.05rem; max-width: 46ch; }
+.hero .lede { font-size: 1.05rem; max-width: 62ch; }
 .hero-meta {
   display: flex;
   flex-wrap: wrap;
@@ -269,26 +265,6 @@ nav.main-nav a:hover, nav.main-nav a.active {
 }
 .social-row.sm a { width: 34px; height: 34px; }
 .social-row.sm svg { width: 15px; height: 15px; }
-
-/* Small circular avatar used on sub-page heroes (e.g. Recherche) */
-.page-hero-flex {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 32px;
-  flex-wrap: wrap;
-}
-.page-hero-text { flex: 1 1 420px; }
-.avatar-circle {
-  flex: none;
-  width: 108px;
-  height: 108px;
-  border-radius: 50%;
-  overflow: hidden;
-  box-shadow: var(--shadow-sm);
-  border: 3px solid var(--bg-card);
-}
-.avatar-circle img { width: 100%; height: 100%; object-fit: cover; }
 
 /* ---------- Cards / grids ---------- */
 .grid {
@@ -466,6 +442,32 @@ nav.main-nav a:hover, nav.main-nav a.active {
 .social-row a:hover { background: var(--sage); color: #fff; }
 .social-row svg { width: 18px; height: 18px; }
 
+.social-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.social-pills a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px 7px 7px;
+  border-radius: 999px;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-decoration: none;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.social-pills a:hover { transform: translateY(-1px); box-shadow: 0 6px 14px -6px rgba(0, 0, 0, 0.35); }
+.social-pills .badge {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+.social-pills svg { width: 12px; height: 12px; }
+
 /* ---------- Botanical decorations ---------- */
 .deco {
   position: absolute;
@@ -492,6 +494,7 @@ footer.site-footer {
 footer.site-footer h4 { color: #fff; font-family: var(--sans); font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 16px; }
 footer.site-footer p { color: #b9cdbe; font-size: 0.9rem; }
 footer.site-footer a { color: #dcebe0; font-size: 0.9rem; }
+footer.site-footer .social-pills a { color: #fff; font-size: 0.8rem; }
 footer.site-footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .footer-bottom {
   border-top: 1px solid rgba(255,255,255,0.14);
@@ -522,8 +525,6 @@ footer.site-footer ul { list-style: none; margin: 0; padding: 0; display: flex; 
   .nav-toggle { display: flex; }
   .header-actions .btn-primary.hide-mobile { display: none; }
   .grid-3, .grid-2 { grid-template-columns: 1fr; }
-  .page-hero-flex { flex-direction: column-reverse; }
-  .avatar-circle { width: 84px; height: 84px; }
   .pub-item { grid-template-columns: 1fr; gap: 6px; }
   .pub-item .pub-link { justify-self: start; }
   .contact-grid { grid-template-columns: 1fr; }
